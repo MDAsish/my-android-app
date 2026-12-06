@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "384945600327",
+    "firebase_url": "https://asis-omor-enterprise-default-rtdb.firebaseio.com",
+    "project_id": "asis-omor-enterprise",
+    "storage_bucket": "asis-omor-enterprise.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384945600327:android:25b0b63cddc5328ef2fe62",
+        "android_client_info": {
+          "package_name": "Omor.asis9087.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDw3BET7WIuhg-dzmT3mZioRGLpum2h9YE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

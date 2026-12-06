@@ -1,0 +1,6 @@
+{
+  "name": "Asis Omor Enterprise",
+  "description": "Grocery shop and supermarket management app with POS billing, barcode scanning, inventory, Cash Khata, purchases, expenses, reports, and role-based Firebase sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
